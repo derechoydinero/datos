@@ -1,0 +1,99 @@
+{
+ "snapshot": "2026-11-27",
+ "read_from": "https://derechoydinero.com",
+ "state-legal-figures": {
+  "figures": 1139,
+  "figures_by_status": {
+   "P": 1053,
+   "S": 83,
+   "D": 3
+  },
+  "figures_states": 52,
+  "figures_register_generated": "2026-11-27",
+  "deadlines": 184,
+  "deadline_states": 51,
+  "spanish_access_rows": 135,
+  "spanish_access_by_level": {
+   "metro": 87,
+   "state": 48
+  },
+  "spanish_access_least_access_state": {
+   "name": "Kansas",
+   "people_per_firm": 7626
+  }
+ },
+ "open-settlements": {
+  "rows_published_on_site": 83,
+  "closed_before_snapshot_dropped": 0,
+  "open_on_snapshot": 83,
+  "earliest_deadline": "2026-11-29",
+  "latest_deadline": "2027-05-17"
+ },
+ "files": {
+  "CITATION.cff": {
+   "bytes": 1289,
+   "sha256": "262a0866fee662c0e6dd839789f0d3639a9e674374960b91b84e34018d0b30cf"
+  },
+  "LICENSE": {
+   "bytes": 18657,
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+  },
+  "METHOD.md": {
+   "bytes": 3947,
+   "sha256": "a0e477a03bb7e87314fb5e746d693bc459d49ecb2641cf8119b9ad908a8187fd"
+  },
+  "NOTICE.md": {
+   "bytes": 2237,
+   "sha256": "3bc90636c61ac48ae7295ca40311ddc377279bef7017657a83fa643610a504de"
+  },
+  "README.hf.md": {
+   "bytes": 7254,
+   "sha256": "d81161420fe6008bd034cadbbfabb4f23542120ae7697f1f2ac865eed87421b1"
+  },
+  "README.md": {
+   "bytes": 6497,
+   "sha256": "07f2d2075e5ac233478dfe6e91a35c98bf7f91ccb4e1769fff51859604c7d57d"
+  },
+  "datapackage.json": {
+   "bytes": 5938,
+   "sha256": "778125de7a58e2d1d94a318562f00fe6a6c623bfb0d48ec96864fe32a1edfcb1"
+  },
+  "open-settlements/settlements.csv": {
+   "bytes": 203020,
+   "sha256": "37c20af8d06881ffab3f3b5ee71e59c6ebcab6c20f0b48471757a06692aa9dc1"
+  },
+  "open-settlements/settlements.json": {
+   "bytes": 347316,
+   "sha256": "1f79f27e3fd6b253503885ee807097082b62d6b45e431f981c5d4b59b536424d"
+  },
+  "open-settlements/settlements.parquet": {
+   "bytes": 117412,
+   "sha256": "dcb50ad79cd56f204d05628512cf0aa6e3d98c194a27a23be119dae5b145e3a9"
+  },
+  "state-legal-figures/deadlines.csv": {
+   "bytes": 43036,
+   "sha256": "4d0e1bc82f531fbcb3093e275edb07ffaf97b89633fedb18640ad79301b4bee5"
+  },
+  "state-legal-figures/deadlines.parquet": {
+   "bytes": 15933,
+   "sha256": "7d1137ff58ab592218dfe202d7f82aa5c5960711919ea7a3b877883046c3a58b"
+  },
+  "state-legal-figures/figures.csv": {
+   "bytes": 574669,
+   "sha256": "78cee5de53d56866d58a78b04747bb0b874dc52411d4264205ea348de913ae11"
+  },
+  "state-legal-figures/figures.parquet": {
+   "bytes": 95433,
+   "sha256": "bd12460139ccfa533a95c331c1e8011511d86eb24719d05f2d9bfec8c015d528"
+  },
+  "state-legal-figures/spanish_access.csv": {
+   "bytes": 10324,
+   "sha256": "72e7c0d8ed6b2ffa4758f3aa790b972ef9590d2b0550cdf8898d3276c9cd9f26"
+  },
+  "state-legal-figures/spanish_access.parquet": {
+   "bytes": 13426,
+   "sha256": "bf65839d5b4f323179ce9acbd244396e88c74fc960b9d7b763c75c727d8183a4"
+  }
+ },
+ "attribution": "upstream"
+}

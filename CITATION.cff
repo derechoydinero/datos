@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below. / Si usa estos datos, cítelos así."
+title: "Derecho y Dinero: US state legal figures and open class-action settlements"
+type: dataset
+authors:
+  - name: "Derecho y Dinero"
+    website: "https://derechoydinero.com"
+url: "https://derechoydinero.com/en/sources/"
+repository: "https://github.com/derechoydinero/datos"
+version: "2026-11-27"
+date-released: "2026-11-27"
+license: CC-BY-4.0
+# After the first Zenodo deposit, add its concept DOI here:
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+#     description: "Concept DOI (all versions)"
+keywords:
+  - legal information
+  - statute of limitations
+  - class action settlements
+  - claim deadlines
+  - Spanish
+  - consumer protection
+abstract: "Every figure printed in the Derecho y Dinero state guides, with its official source, quoted words and date read; deadlines to sue by state; and open US class-action settlements with claim deadlines quoted from each official settlement site, with Spanish and English summaries. Legal information, not legal advice."
+references:
+  - type: dataset
+    title: "Open legal-market datasets"
+    authors:
+      - name: "Probative Growth"
+    url: "https://probativegrowth.com"
+    license: CC-BY-4.0

@@ -1,0 +1,329 @@
+{
+ "name": "derechoydinero-legal-figures-and-settlements",
+ "title": "Derecho y Dinero: US state legal figures and open class-action settlements",
+ "version": "2026-11-27",
+ "homepage": "https://derechoydinero.com/en/sources/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Derecho y Dinero",
+   "path": "https://derechoydinero.com",
+   "role": "publisher"
+  }
+ ],
+ "resources": [
+  {
+   "name": "figures",
+   "path": "state-legal-figures/figures.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every figure printed in the state guides, with official source, quote and date read",
+   "schema": {
+    "fields": [
+     {
+      "name": "figure_id",
+      "type": "string"
+     },
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "topic",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "dataset",
+      "type": "string"
+     },
+     {
+      "name": "label_es",
+      "type": "string"
+     },
+     {
+      "name": "value_es",
+      "type": "string"
+     },
+     {
+      "name": "label_en",
+      "type": "string"
+     },
+     {
+      "name": "value_en",
+      "type": "string"
+     },
+     {
+      "name": "citation",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "read",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "status_meaning",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "deadlines",
+   "path": "state-legal-figures/deadlines.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Deadlines to sue and to file a discrimination charge, by state, with the statute cited",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_name",
+      "type": "string"
+     },
+     {
+      "name": "claim_type",
+      "type": "string"
+     },
+     {
+      "name": "claim_type_name",
+      "type": "string"
+     },
+     {
+      "name": "period",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "citation",
+      "type": "string"
+     },
+     {
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "name": "read",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "status_meaning",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "spanish_access",
+   "path": "state-legal-figures/spanish_access.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Spanish speakers with limited English per law firm showing Spanish, by state and metro",
+   "schema": {
+    "fields": [
+     {
+      "name": "level",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "code",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "spanish_lep",
+      "type": "integer"
+     },
+     {
+      "name": "moe90",
+      "type": "integer"
+     },
+     {
+      "name": "firms_listed",
+      "type": "integer"
+     },
+     {
+      "name": "firms_with_spanish",
+      "type": "integer"
+     },
+     {
+      "name": "people_per_firm",
+      "type": "integer"
+     },
+     {
+      "name": "acs_vintage",
+      "type": "string"
+     },
+     {
+      "name": "firm_sites_read_through",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "settlements",
+   "path": "open-settlements/settlements.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Open US class-action settlements with claim deadlines, quoted from official sites",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "name_en",
+      "type": "string"
+     },
+     {
+      "name": "name_es",
+      "type": "string"
+     },
+     {
+      "name": "defendant",
+      "type": "string"
+     },
+     {
+      "name": "category",
+      "type": "string"
+     },
+     {
+      "name": "claim_deadline",
+      "type": "string"
+     },
+     {
+      "name": "proof_required",
+      "type": "string"
+     },
+     {
+      "name": "administrator",
+      "type": "string"
+     },
+     {
+      "name": "court",
+      "type": "string"
+     },
+     {
+      "name": "official_site",
+      "type": "string"
+     },
+     {
+      "name": "claim_url",
+      "type": "string"
+     },
+     {
+      "name": "who_is_included_quote",
+      "type": "string"
+     },
+     {
+      "name": "who_is_included_url",
+      "type": "string"
+     },
+     {
+      "name": "deadline_quote",
+      "type": "string"
+     },
+     {
+      "name": "deadline_url",
+      "type": "string"
+     },
+     {
+      "name": "payout_quote",
+      "type": "string"
+     },
+     {
+      "name": "payout_url",
+      "type": "string"
+     },
+     {
+      "name": "proof_quotes",
+      "type": "string"
+     },
+     {
+      "name": "summary_en",
+      "type": "string"
+     },
+     {
+      "name": "summary_es",
+      "type": "string"
+     },
+     {
+      "name": "who_en",
+      "type": "string"
+     },
+     {
+      "name": "who_es",
+      "type": "string"
+     },
+     {
+      "name": "payout_en",
+      "type": "string"
+     },
+     {
+      "name": "payout_es",
+      "type": "string"
+     },
+     {
+      "name": "proof_en",
+      "type": "string"
+     },
+     {
+      "name": "proof_es",
+      "type": "string"
+     },
+     {
+      "name": "date_read",
+      "type": "string"
+     },
+     {
+      "name": "live_checked_on",
+      "type": "string"
+     }
+    ]
+   }
+  }
+ ]
+}
