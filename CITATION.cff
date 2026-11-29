@@ -5,16 +5,21 @@ type: dataset
 authors:
   - name: "Derecho y Dinero"
     website: "https://derechoydinero.com"
+    email: "hola@derechoydinero.com"
+doi: "10.5281/zenodo.24617753"
 url: "https://derechoydinero.com/en/sources/"
 repository: "https://github.com/derechoydinero/datos"
-version: "2026-11-27"
-date-released: "2026-11-27"
+repository-artifact: "https://zenodo.org/records/24617753"
+version: "2026-11-29"
+date-released: "2026-11-29"
 license: CC-BY-4.0
-# After the first Zenodo deposit, add its concept DOI here:
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXX"
-#     description: "Concept DOI (all versions)"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24617753"
+    description: "CERN Zenodo archival version DOI"
+  - type: url
+    value: "https://huggingface.co/datasets/DerechoDinero/us-settlements-spanish-access-audit-2026"
+    description: "Hugging Face open dataset mirror"
 keywords:
   - legal information
   - statute of limitations
@@ -22,7 +27,7 @@ keywords:
   - claim deadlines
   - Spanish
   - consumer protection
-abstract: "Every figure printed in the Derecho y Dinero state guides, with its official source, quoted words and date read; deadlines to sue by state; and open US class-action settlements with claim deadlines quoted from each official settlement site, with Spanish and English summaries. Legal information, not legal advice."
+abstract: "Every figure printed in the Derecho y Dinero state guides, with its official source, quoted words and date read; deadlines to sue by state; Spanish-language access across 18,641 US law firms; and open US class-action settlements audited for Spanish-language availability (95.28% English-only across 127 crawler-readable official court settlement sites). Información legal, no asesoría legal."
 references:
   - type: dataset
     title: "Open legal-market datasets"

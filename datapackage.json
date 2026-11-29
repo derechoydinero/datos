@@ -1,7 +1,7 @@
 {
  "name": "derechoydinero-legal-figures-and-settlements",
  "title": "Derecho y Dinero: US state legal figures and open class-action settlements",
- "version": "2026-11-27",
+ "version": "2026-11-29",
  "homepage": "https://derechoydinero.com/en/sources/",
  "licenses": [
   {
@@ -325,5 +325,12 @@
     ]
    }
   }
- ]
+ ],
+ "id": "https://doi.org/10.5281/zenodo.24617753",
+ "doi": "10.5281/zenodo.24617753",
+ "mirrors": {
+  "zenodo": "https://zenodo.org/records/24617753",
+  "huggingface": "https://huggingface.co/datasets/DerechoDinero/us-settlements-spanish-access-audit-2026",
+  "github": "https://github.com/derechoydinero/datos"
+ }
 }

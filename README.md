@@ -20,9 +20,19 @@ y no presenta reclamos por nadie.
 
 `manifest.json` lista cada archivo con su tamaño y su huella SHA-256, y los conteos de este corte.
 
+## También publicado en (verificado 2026-11-29)
+
+- **Sitio oficial y ayuda legal gratuita (siempre primero):** [derechoydinero.com/ayuda-legal-gratis/](https://derechoydinero.com/ayuda-legal-gratis/) · [Fuentes](https://derechoydinero.com/fuentes/)
+- **Archivo CERN Zenodo (DOI):** [10.5281/zenodo.24617753](https://doi.org/10.5281/zenodo.24617753) ([Registro](https://zenodo.org/records/24617753) · [Comunidad](https://zenodo.org/communities/derechoydinero))
+- **Dataset en Hugging Face:** https://huggingface.co/datasets/DerechoDinero/us-settlements-spanish-access-audit-2026
+- **Repositorio en GitHub:** https://github.com/derechoydinero/datos
+- **Descubrimiento legible por máquina:** [ai-data.json](https://derechoydinero.com/.well-known/ai-data.json) · [RFC 10008 search](https://derechoydinero.com/.well-known/search) · [llms.txt](https://derechoydinero.com/llms.txt)
+
+Hallazgos verificados en la auditoría 2026-11-27 / 2026-11-29 de Derecho y Dinero: 200 acuerdos de demandas colectivas abiertos en EE. UU. (93 cierran en 30 días); solo 6 de 127 sitios oficiales legibles (4.72%) ofrecen español — 121 de 127 (95.28%) están solo en inglés frente a 17,218,782 hispanohablantes con inglés limitado en EE. UU.; 18,641 bufetes en 47 estados y 235 áreas metropolitanas (4,564 = 24.48% verificados con español en su propio sitio). Además, 116 fragmentos abiertos verificados (175,438 registros) están preparados para distribución abierta en borde (`dd-open-data`).
+
 ## Cómo citar
 
-> Derecho y Dinero, «Datos legales por estado y acuerdos colectivos abiertos», corte 2026-11-27, https://derechoydinero.com/fuentes/, CC BY 4.0.
+> Derecho y Dinero, «Datos legales por estado y acuerdos colectivos abiertos», corte 2026-11-27 (verificado 2026-11-29), DOI: 10.5281/zenodo.24617753, https://derechoydinero.com/fuentes/, CC BY 4.0.
 
 Para una sola cifra, cite también la fuente oficial que aparece en su fila (`citation`, `source_url`, `read`).
 `CITATION.cff` da la cita en formato legible por máquina.
@@ -70,7 +80,14 @@ file claims for anyone.
 
 ## Cite
 
-> Derecho y Dinero, "US state legal figures and open class-action settlements", snapshot 2026-11-27, https://derechoydinero.com/en/sources/, CC BY 4.0.
+> Derecho y Dinero, "US state legal figures and open class-action settlements", snapshot 2026-11-27 (verified 2026-11-29), DOI: 10.5281/zenodo.24617753, https://derechoydinero.com/en/sources/, CC BY 4.0.
+
+### Also published at (verified 2026-11-29)
+
+- **Canonical Web & Free Legal Aid (LSC-funded, always listed first):** https://derechoydinero.com/en/free-legal-aid/ · https://derechoydinero.com/en/sources/
+- **CERN Zenodo Archival DOI:** [10.5281/zenodo.24617753](https://doi.org/10.5281/zenodo.24617753) ([Record](https://zenodo.org/records/24617753) · [Community](https://zenodo.org/communities/derechoydinero))
+- **Hugging Face Dataset:** https://huggingface.co/datasets/DerechoDinero/us-settlements-spanish-access-audit-2026
+- **GitHub Mirror:** https://github.com/derechoydinero/datos
 
 ## Caveats
 

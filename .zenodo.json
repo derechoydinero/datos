@@ -2,15 +2,58 @@
  "title": "Derecho y Dinero: US state legal figures and open class-action settlements",
  "upload_type": "dataset",
  "description": "<p>Open data behind <a href=\"https://derechoydinero.com/\">derechoydinero.com</a>, a Spanish-first site for people in the United States. The site is the source of truth; this record is a dated snapshot.</p><ul><li><b>figures</b>: every figure printed in the state guides (deadlines, fee caps, benefit maximums, small-claims limits, legal-aid counts and more), each with its legal citation, official source URL, quoted words and date read, in Spanish and English.</li><li><b>deadlines</b>: deadlines to sue by state (personal injury, wrongful death, property damage) and to file an employment-discrimination charge with the state agency, with the statute cited.</li><li><b>settlements</b>: open US class-action settlements with claim deadlines; who is included, proof asked for and payment terms quoted word for word from each official settlement site, with Spanish and English summaries.</li></ul><p>No personal data. Legal information, not legal advice. Derecho y Dinero is not a law firm, not a lawyer referral service and does not file claims. Method: METHOD.md. Pages: <a href=\"https://derechoydinero.com/en/sources/\">sources</a>, <a href=\"https://derechoydinero.com/en/tools/deadlines/\">deadline calculator</a>, <a href=\"https://derechoydinero.com/en/money/data/\">settlement data</a>.</p>",
- "creators": [{"name": "Derecho y Dinero"}],
+ "creators": [
+  {
+   "name": "Derecho y Dinero"
+  }
+ ],
  "license": "cc-by-4.0",
  "access_right": "open",
  "language": "spa",
- "keywords": ["statute of limitations", "class action settlements", "claim deadlines", "legal information", "Spanish", "consumer protection", "United States", "plazos para demandar", "acuerdos de demandas colectivas"],
- "related_identifiers": [
-  {"identifier": "https://derechoydinero.com/en/sources/", "relation": "isSupplementTo", "resource_type": "other"},
-  {"identifier": "https://derechoydinero.com/dinero/datos/", "relation": "isSupplementTo", "resource_type": "other"},
-  {"identifier": "https://github.com/derechoydinero/datos", "relation": "isSupplementTo", "resource_type": "dataset"}
+ "keywords": [
+  "statute of limitations",
+  "class action settlements",
+  "claim deadlines",
+  "legal information",
+  "Spanish",
+  "consumer protection",
+  "United States",
+  "plazos para demandar",
+  "acuerdos de demandas colectivas"
  ],
- "notes": "Snapshot of the files published at https://derechoydinero.com/datos/ and https://derechoydinero.com/dinero/datos/. Settlements close on their deadlines: check each official site before filing. Contact: hola@derechoydinero.com"
+ "related_identifiers": [
+  {
+   "identifier": "https://derechoydinero.com/en/sources/",
+   "relation": "isSupplementTo",
+   "resource_type": "other"
+  },
+  {
+   "identifier": "https://derechoydinero.com/dinero/datos/",
+   "relation": "isSupplementTo",
+   "resource_type": "other"
+  },
+  {
+   "identifier": "https://github.com/derechoydinero/datos",
+   "relation": "isSupplementTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "10.5281/zenodo.24617753",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://huggingface.co/datasets/DerechoDinero/us-settlements-spanish-access-audit-2026",
+   "relation": "isSupplementedBy",
+   "resource_type": "dataset"
+  }
+ ],
+ "notes": "Snapshot of the files published at https://derechoydinero.com/datos/ and https://derechoydinero.com/dinero/datos/. Settlements close on their deadlines: check each official site before filing. Contact: hola@derechoydinero.com",
+ "communities": [
+  {
+   "identifier": "derechoydinero"
+  }
+ ],
+ "version": "2026-11-29",
+ "publication_date": "2026-11-29"
 }
